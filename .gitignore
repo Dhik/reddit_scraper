@@ -1,0 +1,39 @@
+# Virtual environment
+myenv/
+venv/
+.venv/
+ENV/
+env/
+
+# Environment variables
+.env
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# MyPy cache
+.mypy_cache/
+
+# Project specific - intermediate data
+scraped_posts.json
